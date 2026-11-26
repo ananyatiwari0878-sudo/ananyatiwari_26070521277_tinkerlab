@@ -1,0 +1,41 @@
+body {
+  background-color: crimson; 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  font-family: Arial, sans-serif; 
+  color: white;
+  margin: 0;
+  padding: 0;
+} 
+
+.form-container { 
+  background: rgba(0, 0, 0, 0.6); 
+  padding: 30px; 
+  margin: 80px auto; 
+  width: 350px; 
+  border-radius: 15px; 
+  box-shadow: 0 0 10px #000; 
+  box-sizing: border-box; 
+} 
+
+.input-field, select, .button { 
+  width: 100%; 
+  padding: 10px; 
+  margin-top: 15px; 
+  border: 1px solid black; 
+  border-radius: 5px; 
+  box-sizing: border-box;
+} 
+
+.button { 
+  background-color: azure; 
+  border: 2px solid #000; 
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #d0e8e8; 
+}
